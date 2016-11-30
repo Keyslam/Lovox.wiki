@@ -16,4 +16,4 @@ Shortcut for Model.new().
 
 Puts the model into the z-buffer of the camera. It gets drawn when Camera:render() is called.
 
-Model:draw(x, y, z, rotation, xscale, yscale)
+`Model:draw(x, y, z, rotation, xscale, yscale)`
