@@ -3,6 +3,7 @@ Here's how you load or create your models.
 
 
 Creates and returns a new model from the path specified.
+
 `ModelData.newFromPath(path)` .
 
 
