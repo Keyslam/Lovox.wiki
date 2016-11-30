@@ -1,27 +1,27 @@
-A model needs ModelData to be able to render anything.
-Here's how you load or create your models.
+A Model needs ModelData to be able to render anything.
+Here's how you load or create your ModelData.
 
 ***
 
-Creates and returns a new model from the path specified.
+Creates and returns new ModelData from the path specified.
 
 `ModelData.newFromPath(path)`
 
 ***
 
-Creates and returns a new (2d) model from the ImageData provided.
+Creates and returns new (2d) ModelData from the ImageData provided.
 
 `ModelData.newFromImage(ImageData)` 
 
 ***
 
-Creates and returns a new (2d) model from the graphical functions in the function.
+Creates and returns new (2d) ModelData from the graphical functions in the function.
 
 `ModelData.newFromFunc(func, width, height)` 
 
 ***
 
-Creates and returns a new model. Automatically detects if source is a path, imagedata, etc.
+Creates and returns new ModelData. Automatically detects if source is a path, ImageData, etc.
 
 `ModelData.new(source)` 
 
