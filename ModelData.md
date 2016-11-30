@@ -3,7 +3,7 @@ Here's how you load or create your models.
 
 
 > Creates and returns a new model from the path specified.
-> `ModelData.newFromPath(path)`
+`ModelData.newFromPath(path)`
 
 
 Creates and returns a new (2d) model from the ImageData provided.
