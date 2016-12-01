@@ -29,4 +29,4 @@ Creates and returns new ModelData. Automatically detects if source is a path, Im
 
 Shortcut for ModelData.new().
 
-`ModelData(Source)` 
+`ModelData(source)` 
