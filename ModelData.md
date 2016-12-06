@@ -30,3 +30,10 @@ Creates and returns new ModelData. Automatically detects if source is a path, Im
 Shortcut for ModelData.new().
 
 `ModelData(source)` 
+
+***
+
+Creates and returns new ModelData from a .vox.
+This function is very slow. Only use it for quick testing.
+
+`ModelData.newFromVox(path)`
