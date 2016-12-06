@@ -39,9 +39,8 @@ Sets the camera scale to s.
 
 ***
 
-Internal function. Calculates the 'Depth Score' depending on x, y, z, and the camera rotation.
-
-`depth = Camera:getDepth(x, y, z)`
+Updates internal rotation values. Updates automatically.
+`Camera:updateRotations()`
 
 ***
 
@@ -66,12 +65,6 @@ Translates screen coordinates to world coordinates (z is 0).
 Adds a model to the z-buffer.
 
 `Camera:draw(model, depth)`
-
-***
-
-Updates the camera.
-
-`Camera:update()`
 
 ***
 
